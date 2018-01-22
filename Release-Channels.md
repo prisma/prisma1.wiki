@@ -1,11 +1,11 @@
 ## Supported Release Channels
 We support two release channels:
 * a **stable** channel to which we want to release every 2 weeks.
-	* Version pattern: `x.y.z`
-	* Example: `1.2.0`
+	* Version pattern: `x.y.z` and `x.y`
+	* Example: `1.2.0` and `1.2`
 * an **unstable** channel containing all the latest changes that will go into the next stable release. Releases in this channel are tagged with a version that indicates the next stable release we are working towards.
-	* Version pattern: `x.y-beta-[rolling number]`
-	* Example: 1.2-beta-4
+	* Version pattern: `x.y-beta-[rolling number]` and `x.y-beta`
+	* Example: `1.2-beta-4` and `1.2-beta`
 
 
 ## Implementation / Automation
