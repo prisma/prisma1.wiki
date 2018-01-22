@@ -4,7 +4,7 @@ We support two release channels:
 	* Version pattern: `x.y.z`
 	* Example: `1.2.0`
 * an **unstable** channel containing all the latest changes that will go into the next stable release. Releases in this channel are tagged with a version that indicates the next stable release we are working towards.
-	* Version pattern: `x.y.z-beta-[rolling number]`
+	* Version pattern: `x.y-beta-[rolling number]`
 	* Example: 1.2.0-beta-4
 
 
