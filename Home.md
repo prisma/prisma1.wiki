@@ -1,1 +1,1 @@
-Welcome to the prisma wiki!
+Welcome to the Prisma wiki!
